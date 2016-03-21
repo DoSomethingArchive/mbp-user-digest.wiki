@@ -12,4 +12,10 @@ We’re proud of our 5+ million members. Each has an interest in one or many of 
 > Meet Briana, an active DoSomething.org member who after signing up for several campaigns found herself flooded by email messages specific to each of the campaigns. 
 > Credit to Marah Lidey of DoSomething.org
 
+We've learned that sending campaign-specific email messages can become overwhelming. “I'm keen, I'm excited, I've signed up for five campaigns,” a member thinks. And then, frustrated, “My email inbox is flooded with messages about the different campaigns.” Sign up for more campaigns, receive more emails. The member is left feeling punished for their participation.
+
+#### A “special” message just for you
+
+We came up with the solution of a custom digest email message, summarizing all the campaigns a member has signed up for. Not one, five, or 10 email messages. Just one per week, with content specific to the member. To achieve this we had to generate customised email messages, each based on the member’s campaign activity. Five million user documents filtered and sorted to ensure the message content is current and relevant in order to generate 600,000+ custom email messages.
+
 Next: **[Table of Contents](https://github.com/DoSomething/mbp-user-digest/wiki/1.-Table-of-Contents)**
