@@ -1,7 +1,6 @@
 DoSomething.org has over 5 million members from around the world. A member is any person who has joined our movement to make the world a better place. Currently we have over [250 campaigns](https://www.dosomething.org/us/campaigns) directed towards issues our members care about.  Join a campaign, make a difference, be a part of our movement.
-Communication with our members is done primarily through email and SMS. Communication in a meaningful, non-spammy way is the challenge. Hundreds of thousands of custom email messages, personalized for each member making the content relevant and valuable.  
 
-Through parallelization and concurrency using our existing technology stack, we were able to meet the challenge. 
+Communication with our members is done primarily through email and SMS. Communication in a meaningful, non-spammy way is the challenge. Hundreds of thousands of custom email messages, personalized for each member making the content relevant and valuable. Through parallelization and concurrency using our existing technology stack, we were able to meet the challenge. 
 
 #### How to make them happy?
 
